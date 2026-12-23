@@ -1,0 +1,14 @@
+{
+  "name": "llm-rag-evals",
+  "version": "1.0.0",
+  "description": "Retrieval-augmented answers with citations, a refusal guardrail and an evaluation harness (accuracy, groundedness, refusals, latency, cost) that gates CI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "eval": "node src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "24.10.1" }
+}

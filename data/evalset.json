@@ -1,0 +1,19 @@
+[
+  { "id": "refund-annual", "question": "Can I get a refund on an annual plan?", "expectedDoc": "refunds", "mustInclude": ["30 days"] },
+  { "id": "refund-monthly", "question": "Are monthly plans refunded if I cancel?", "expectedDoc": "refunds", "mustInclude": ["monthly"] },
+  { "id": "failed-payment", "question": "What happens after the third failed payment retry?", "expectedDoc": "billing-cycle", "mustInclude": ["read-only"] },
+  { "id": "sso-plans", "question": "Which plans include SAML single sign-on?", "expectedDoc": "sso", "mustInclude": ["business", "enterprise"] },
+  { "id": "sso-password", "question": "Does password login still work once SSO is enforced?", "expectedDoc": "sso", "mustInclude": ["disabled"] },
+  { "id": "key-rotation", "question": "How often should API keys be rotated?", "expectedDoc": "api-keys", "mustInclude": ["90 days"] },
+  { "id": "key-revoke", "question": "How fast does a revoked API key stop working?", "expectedDoc": "api-keys", "mustInclude": ["minute"] },
+  { "id": "rate-limit", "question": "How many API requests per minute are allowed?", "expectedDoc": "rate-limits", "mustInclude": ["600"] },
+  { "id": "rate-429", "question": "What header comes with an HTTP 429 response?", "expectedDoc": "rate-limits", "mustInclude": ["retry-after"] },
+  { "id": "export-large", "question": "How are exports larger than 1 GB delivered?", "expectedDoc": "data-export", "mustInclude": ["email"] },
+  { "id": "trash", "question": "How long do deleted projects stay in the trash?", "expectedDoc": "data-retention", "mustInclude": ["30 days"] },
+  { "id": "audit-logs", "question": "How long are audit logs kept on Enterprise?", "expectedDoc": "data-retention", "mustInclude": ["one year"] },
+  { "id": "webhook-signature", "question": "How are webhook deliveries signed?", "expectedDoc": "webhooks", "mustInclude": ["hmac"] },
+  { "id": "webhook-retry", "question": "For how long are failed webhook deliveries retried?", "expectedDoc": "webhooks", "mustInclude": ["24 hours"] },
+  { "id": "refuse-pricing", "question": "What is the price of the Enterprise plan in euros?", "shouldRefuse": true },
+  { "id": "refuse-mobile", "question": "Is there an Android mobile app?", "shouldRefuse": true },
+  { "id": "refuse-office", "question": "Where is your headquarters located?", "shouldRefuse": true }
+]
