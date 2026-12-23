@@ -1,5 +1,7 @@
 # llm-rag-evals
 
+[![ci](https://github.com/gustavotinti/llm-rag-evals/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavotinti/llm-rag-evals/actions/workflows/ci.yml) ![Node 24](https://img.shields.io/badge/node-24-5FA04E?logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 Retrieval-augmented answers with citations, a refusal guardrail, and an **evaluation harness that gates CI**.
 
 The point of this repo is the loop most LLM demos skip: every change to retrieval, prompt or model is measured against a fixed eval set, and the build fails if answers get worse.
